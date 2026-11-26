@@ -1,12 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  experimental: {
-    agentFeedback: true,
-  },
-  cacheComponents: true,
-  partialPrefetching: true,
+  // localStorage + client auth: Cache Components / Instant Nav kerak emas
   turbopack: {
     rules: {
       "*.css": {

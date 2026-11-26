@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(880px 380px at 100% -6%, #fbeaec 0%, transparent 56%),
+    radial-gradient(640px 320px at 0% 0%, #fff0f2 0%, transparent 50%),
+    #fff8f8;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+::selection {
+  background: #ffdadb;
+  color: #4c0315;
+}
+
+main h1 {
+  font-family: var(--font-playfair), ui-serif, Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+main :is(.rounded-xl, .rounded-2xl, .rounded-3xl).bg-white {
+  border-color: #efdfe1;
+  box-shadow: 0 22px 48px -32px rgba(76, 3, 21, 0.48);
+}
+
+main table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+main thead th {
+  background: #fff0f2;
+  color: #8b7478;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+main tbody tr {
+  transition: background-color 0.16s ease;
+}
+
+main tbody tr:hover {
+  background: #fff8f8;
+}
+
+main :is(button, a).bg-\[\#4c0315\],
+main :is(button, a).bg-\[\#6a1b29\] {
+  border-radius: 9999px;
+  box-shadow: 0 12px 22px -14px rgba(76, 3, 21, 0.8);
 }
