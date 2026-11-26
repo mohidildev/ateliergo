@@ -1,17 +1,12 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { AdminProvider } from "@/components/store/AdminStore";
 import AppShell from "@/components/layout/AppShell";
 
-const sans = Inter({
+const sans = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
-});
-
-const display = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-playfair",
+  variable: "--font-sans",
 });
 
 export const metadata: Metadata = {
@@ -25,8 +20,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="uz" className={`${sans.variable} ${display.variable}`}>
-      <body className="min-h-screen bg-[#fff8f8] text-[#22191b] antialiased">
+    <html lang="uz" className={sans.variable}>
+      <body className="min-h-screen bg-[#fff8f8] font-[family-name:var(--font-sans)] text-[#22191b] antialiased">
         <AdminProvider>
           <AppShell>{children}</AppShell>
         </AdminProvider>

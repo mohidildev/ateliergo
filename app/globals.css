@@ -9,11 +9,7 @@ body {
     radial-gradient(880px 380px at 100% -6%, #fbeaec 0%, transparent 56%),
     radial-gradient(640px 320px at 0% 0%, #fff0f2 0%, transparent 50%),
     #fff8f8;
-  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-}
-
-.font-display {
-  font-family: var(--font-playfair), ui-serif, Georgia, serif;
+  font-feature-settings: "ss01" on, "cv11" on;
 }
 
 ::selection {
@@ -22,8 +18,7 @@ body {
 }
 
 main h1 {
-  font-family: var(--font-playfair), ui-serif, Georgia, serif;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.035em;
 }
 
 main :is(.rounded-xl, .rounded-2xl, .rounded-3xl).bg-white {
